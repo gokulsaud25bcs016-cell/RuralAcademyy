@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.bedf012e.css",
+    "main.js": "/static/js/main.613f1484.js",
+    "static/js/453.20359781.chunk.js": "/static/js/453.20359781.chunk.js",
+    "index.html": "/index.html",
+    "main.bedf012e.css.map": "/static/css/main.bedf012e.css.map",
+    "main.613f1484.js.map": "/static/js/main.613f1484.js.map",
+    "453.20359781.chunk.js.map": "/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bedf012e.css",
+    "static/js/main.613f1484.js"
+  ]
+}
